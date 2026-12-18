@@ -1,6 +1,6 @@
 # Resultados del modelo
 
-_Actualizado automáticamente: 2026-12-18 23:45 UTC_
+_Actualizado automáticamente: 2026-12-18 23:57 UTC_
 
 ## Cómo leer esto
 
@@ -12,7 +12,19 @@ _Actualizado automáticamente: 2026-12-18 23:45 UTC_
 ## 1. Picks publicados (en vivo, verificables)
 Cada pick se guardó en `picks/historial.csv` **antes** del partido. El historial de commits de GitHub muestra la fecha y hora exactas de publicación.
 
-_Aún no hay picks publicados._
+| grupo | apuestas | aciertos_% | cuota_media | beneficio_u | roi_% | clv_% |
+|---|---|---|---|---|---|---|
+| Total | 0 | — | — | 0.0 | — | — |
+
+Pendientes de jugarse: **2**
+
+
+### Últimos 30 picks
+
+| fecha | liga | local | visitante | apuesta | cuota | estado | marcador | beneficio |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-20 | SWZ | Thun | Sion | Local | 3.6 | pendiente | — | — |
+| 2026-12-20 | SP2 | Andorra | Cadiz | Visitante | 5.5 | pendiente | — | — |
 
 ## 2. Backtest (simulación con datos pasados)
 
