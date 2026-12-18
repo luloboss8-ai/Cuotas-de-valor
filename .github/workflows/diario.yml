@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # siempre la versión más reciente, no la del momento en que se pidió
 
       - uses: actions/setup-python@v5
         with:
@@ -41,6 +43,7 @@ jobs:
             echo "Sin cambios."
           else
             git commit -m "Picks y resultados $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git pull --rebase
-            git push
+            # Si otra ejecución guardó algo mientras tanto, integrar y quedarse con lo nuevo.
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
           fi
