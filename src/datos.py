@@ -28,6 +28,10 @@ COLUMNAS = [
 ]
 
 
+# Códigos de casas de apuestas tradicionales en los archivos de football-data.
+CASAS = {"B365", "BW", "IW", "PS", "WH", "VC", "BV", "PP", "SKB", "BFD", "LB", "1XB", "CL", "BMGM", "BWIN"}
+
+
 def cargar_config() -> dict:
     with open(RAIZ / "configuracion.json", encoding="utf-8") as f:
         return json.load(f)
@@ -101,16 +105,24 @@ def normalizar(df: pd.DataFrame, liga: str, temporada: str, solo_cierre: bool) -
     res = df["FTR"] if "FTR" in df.columns else df.get("Res")
     out["res"] = res.where(res.isin(["H", "D", "A"])) if res is not None else np.nan
 
+    # Referencia "justa": Betfair Exchange (mercado de intercambio, margen mínimo).
+    # Si no está, Pinnacle (la fuente dejó de publicarlo en 2025) y por último el promedio del mercado.
     for s, cs in (("h", "H"), ("d", "D"), ("a", "A")):
-        pre_pin = _col(df, f"PS{cs}", f"P{cs}")
-        pre_max = _col(df, f"Max{cs}")
-        cie_pin = _col(df, f"PSC{cs}")
-        cie_max = _col(df, f"MaxC{cs}")
+        pre_ref = _col(df, f"BFE{cs}").fillna(_col(df, f"PS{cs}", f"P{cs}")).fillna(_col(df, f"Avg{cs}"))
+        cie_ref = _col(df, f"BFEC{cs}").fillna(_col(df, f"PSC{cs}")).fillna(_col(df, f"AvgC{cs}"))
+        # Mejor cuota entre casas tradicionales (sin el exchange, que cobra comisión).
+        casas_pre = [c for c in df.columns if c.endswith(cs) and c[:-1] in CASAS]
+        casas_cie = [c for c in df.columns if c.endswith("C" + cs) and c[:-2] in CASAS]
+        # Con menos de 3 casas en el archivo usamos la columna "Max" de la fuente.
+        pre_max = (df[casas_pre].apply(pd.to_numeric, errors="coerce").max(axis=1).fillna(_col(df, f"Max{cs}"))
+                   if len(casas_pre) >= 3 else _col(df, f"Max{cs}"))
+        cie_max = (df[casas_cie].apply(pd.to_numeric, errors="coerce").max(axis=1).fillna(_col(df, f"MaxC{cs}"))
+                   if len(casas_cie) >= 3 else _col(df, f"MaxC{cs}"))
         # Si no hay cuota previa (ligas extra), usamos la de cierre.
-        out[f"pin_{s}"] = pre_pin.fillna(cie_pin)
+        out[f"pin_{s}"] = pre_ref.fillna(cie_ref)
         out[f"max_{s}"] = pre_max.fillna(cie_max)
-        out[f"pinc_{s}"] = cie_pin
-    sin_previas = bool(_col(df, "PSH", "PH").isna().all())
+        out[f"pinc_{s}"] = cie_ref
+    sin_previas = bool(_col(df, "BFEH", "PSH", "PH", "AvgH").isna().all())
     out["solo_cierre"] = bool(solo_cierre or sin_previas)
     out = out.dropna(subset=["fecha"])
     return out[COLUMNAS]
