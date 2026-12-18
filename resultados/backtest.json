@@ -1,0 +1,576 @@
+{
+  "periodo": "2022-07-01 a 2026-01-15",
+  "partidos_evaluados": 32981,
+  "precision_probabilidades": {
+    "mercado_pinnacle": 0.5969,
+    "modelo_elo_solo": 0.6106
+  },
+  "estrategias": {
+    "mercado": {
+      "descripcion": "Usa la cuota de Pinnacle (sin margen) como probabilidad justa y busca casas que paguen más.",
+      "total": {
+        "apuestas": 5797,
+        "aciertos_%": 30.4,
+        "cuota_media": 3.71,
+        "beneficio_u": 123.6,
+        "roi_%": 2.1,
+        "clv_%": 5.4
+      },
+      "solo_ligas_con_cuota_previa": {
+        "apuestas": 2397,
+        "aciertos_%": 27.2,
+        "cuota_media": 3.94,
+        "beneficio_u": -13.0,
+        "roi_%": -0.5,
+        "clv_%": 3.5
+      },
+      "por_temporada": {
+        "2022-23": {
+          "apuestas": 1967,
+          "aciertos_%": 30.9,
+          "cuota_media": 3.63,
+          "beneficio_u": 24.2,
+          "roi_%": 1.2,
+          "clv_%": 5.4
+        },
+        "2023-24": {
+          "apuestas": 1729,
+          "aciertos_%": 30.9,
+          "cuota_media": 3.68,
+          "beneficio_u": 54.6,
+          "roi_%": 3.2,
+          "clv_%": 5.4
+        },
+        "2024-25": {
+          "apuestas": 1495,
+          "aciertos_%": 29.7,
+          "cuota_media": 3.8,
+          "beneficio_u": 58.8,
+          "roi_%": 3.9,
+          "clv_%": 4.7
+        },
+        "2025-26": {
+          "apuestas": 606,
+          "aciertos_%": 28.9,
+          "cuota_media": 3.84,
+          "beneficio_u": -14.0,
+          "roi_%": -2.3,
+          "clv_%": 7.1
+        }
+      },
+      "por_liga": {
+        "ARG": {
+          "apuestas": 669,
+          "aciertos_%": 36.6,
+          "cuota_media": 3.3,
+          "beneficio_u": 76.4,
+          "roi_%": 11.4,
+          "clv_%": 6.8
+        },
+        "AUT": {
+          "apuestas": 188,
+          "aciertos_%": 33.5,
+          "cuota_media": 3.66,
+          "beneficio_u": 29.4,
+          "roi_%": 15.6,
+          "clv_%": 7.7
+        },
+        "B1": {
+          "apuestas": 105,
+          "aciertos_%": 23.8,
+          "cuota_media": 4.1,
+          "beneficio_u": -17.0,
+          "roi_%": -16.2,
+          "clv_%": 3.7
+        },
+        "BRA": {
+          "apuestas": 391,
+          "aciertos_%": 34.0,
+          "cuota_media": 3.59,
+          "beneficio_u": 30.0,
+          "roi_%": 7.7,
+          "clv_%": 6.4
+        },
+        "D1": {
+          "apuestas": 131,
+          "aciertos_%": 28.2,
+          "cuota_media": 4.21,
+          "beneficio_u": 13.7,
+          "roi_%": 10.5,
+          "clv_%": 5.3
+        },
+        "D2": {
+          "apuestas": 105,
+          "aciertos_%": 20.0,
+          "cuota_media": 3.87,
+          "beneficio_u": -29.2,
+          "roi_%": -27.8,
+          "clv_%": 2.2
+        },
+        "DNK": {
+          "apuestas": 188,
+          "aciertos_%": 33.5,
+          "cuota_media": 3.83,
+          "beneficio_u": 29.4,
+          "roi_%": 15.7,
+          "clv_%": 5.9
+        },
+        "E0": {
+          "apuestas": 180,
+          "aciertos_%": 23.3,
+          "cuota_media": 4.38,
+          "beneficio_u": -12.4,
+          "roi_%": -6.9,
+          "clv_%": 2.8
+        },
+        "E1": {
+          "apuestas": 132,
+          "aciertos_%": 29.5,
+          "cuota_media": 4.05,
+          "beneficio_u": 8.9,
+          "roi_%": 6.8,
+          "clv_%": 3.5
+        },
+        "E2": {
+          "apuestas": 191,
+          "aciertos_%": 25.7,
+          "cuota_media": 4.06,
+          "beneficio_u": -7.8,
+          "roi_%": -4.1,
+          "clv_%": 2.5
+        },
+        "F1": {
+          "apuestas": 161,
+          "aciertos_%": 24.8,
+          "cuota_media": 3.94,
+          "beneficio_u": -9.9,
+          "roi_%": -6.2,
+          "clv_%": 4.0
+        },
+        "F2": {
+          "apuestas": 148,
+          "aciertos_%": 31.1,
+          "cuota_media": 3.53,
+          "beneficio_u": 8.8,
+          "roi_%": 5.9,
+          "clv_%": 2.8
+        },
+        "G1": {
+          "apuestas": 105,
+          "aciertos_%": 28.6,
+          "cuota_media": 4.08,
+          "beneficio_u": 9.4,
+          "roi_%": 9.0,
+          "clv_%": 3.1
+        },
+        "I1": {
+          "apuestas": 194,
+          "aciertos_%": 32.5,
+          "cuota_media": 3.94,
+          "beneficio_u": 38.5,
+          "roi_%": 19.8,
+          "clv_%": 5.6
+        },
+        "I2": {
+          "apuestas": 198,
+          "aciertos_%": 35.9,
+          "cuota_media": 3.52,
+          "beneficio_u": 42.4,
+          "roi_%": 21.4,
+          "clv_%": 4.4
+        },
+        "JPN": {
+          "apuestas": 323,
+          "aciertos_%": 30.0,
+          "cuota_media": 3.42,
+          "beneficio_u": -25.2,
+          "roi_%": -7.8,
+          "clv_%": 7.1
+        },
+        "MEX": {
+          "apuestas": 284,
+          "aciertos_%": 29.9,
+          "cuota_media": 3.61,
+          "beneficio_u": -6.2,
+          "roi_%": -2.2,
+          "clv_%": 7.0
+        },
+        "N1": {
+          "apuestas": 93,
+          "aciertos_%": 20.4,
+          "cuota_media": 4.59,
+          "beneficio_u": -11.7,
+          "roi_%": -12.6,
+          "clv_%": 3.3
+        },
+        "NOR": {
+          "apuestas": 182,
+          "aciertos_%": 25.8,
+          "cuota_media": 3.82,
+          "beneficio_u": -32.1,
+          "roi_%": -17.6,
+          "clv_%": 6.7
+        },
+        "P1": {
+          "apuestas": 53,
+          "aciertos_%": 26.4,
+          "cuota_media": 3.82,
+          "beneficio_u": -7.2,
+          "roi_%": -13.6,
+          "clv_%": 1.9
+        },
+        "POL": {
+          "apuestas": 230,
+          "aciertos_%": 31.3,
+          "cuota_media": 3.5,
+          "beneficio_u": -1.7,
+          "roi_%": -0.7,
+          "clv_%": 6.5
+        },
+        "SC0": {
+          "apuestas": 53,
+          "aciertos_%": 20.8,
+          "cuota_media": 4.34,
+          "beneficio_u": -11.6,
+          "roi_%": -21.8,
+          "clv_%": 2.1
+        },
+        "SP1": {
+          "apuestas": 167,
+          "aciertos_%": 28.1,
+          "cuota_media": 3.92,
+          "beneficio_u": 8.4,
+          "roi_%": 5.1,
+          "clv_%": 3.7
+        },
+        "SP2": {
+          "apuestas": 190,
+          "aciertos_%": 24.7,
+          "cuota_media": 3.54,
+          "beneficio_u": -30.1,
+          "roi_%": -15.8,
+          "clv_%": 2.8
+        },
+        "SWE": {
+          "apuestas": 209,
+          "aciertos_%": 37.8,
+          "cuota_media": 3.63,
+          "beneficio_u": 45.0,
+          "roi_%": 21.6,
+          "clv_%": 6.2
+        },
+        "SWZ": {
+          "apuestas": 166,
+          "aciertos_%": 30.1,
+          "cuota_media": 3.49,
+          "beneficio_u": -5.4,
+          "roi_%": -3.3,
+          "clv_%": 7.3
+        },
+        "T1": {
+          "apuestas": 191,
+          "aciertos_%": 27.2,
+          "cuota_media": 3.84,
+          "beneficio_u": -6.3,
+          "roi_%": -3.3,
+          "clv_%": 3.1
+        },
+        "USA": {
+          "apuestas": 570,
+          "aciertos_%": 30.5,
+          "cuota_media": 3.64,
+          "beneficio_u": -3.0,
+          "roi_%": -0.5,
+          "clv_%": 6.5
+        }
+      }
+    },
+    "modelo": {
+      "descripcion": "Mezcla nuestro modelo Elo con la probabilidad del mercado.",
+      "total": {
+        "apuestas": 16383,
+        "aciertos_%": 28.1,
+        "cuota_media": 3.8,
+        "beneficio_u": -612.0,
+        "roi_%": -3.7,
+        "clv_%": -0.2
+      },
+      "solo_ligas_con_cuota_previa": {
+        "apuestas": 9102,
+        "aciertos_%": 27.8,
+        "cuota_media": 3.81,
+        "beneficio_u": -504.2,
+        "roi_%": -5.5,
+        "clv_%": -1.2
+      },
+      "por_temporada": {
+        "2022-23": {
+          "apuestas": 5352,
+          "aciertos_%": 28.2,
+          "cuota_media": 3.84,
+          "beneficio_u": -166.7,
+          "roi_%": -3.1,
+          "clv_%": 0.0
+        },
+        "2023-24": {
+          "apuestas": 5051,
+          "aciertos_%": 28.2,
+          "cuota_media": 3.77,
+          "beneficio_u": -203.5,
+          "roi_%": -4.0,
+          "clv_%": -0.3
+        },
+        "2024-25": {
+          "apuestas": 4486,
+          "aciertos_%": 27.8,
+          "cuota_media": 3.79,
+          "beneficio_u": -228.5,
+          "roi_%": -5.1,
+          "clv_%": -0.7
+        },
+        "2025-26": {
+          "apuestas": 1494,
+          "aciertos_%": 28.4,
+          "cuota_media": 3.82,
+          "beneficio_u": -13.3,
+          "roi_%": -0.9,
+          "clv_%": 0.6
+        }
+      },
+      "por_liga": {
+        "ARG": {
+          "apuestas": 1304,
+          "aciertos_%": 28.8,
+          "cuota_media": 3.7,
+          "beneficio_u": -29.1,
+          "roi_%": -2.2,
+          "clv_%": 0.7
+        },
+        "AUT": {
+          "apuestas": 382,
+          "aciertos_%": 31.4,
+          "cuota_media": 3.7,
+          "beneficio_u": 25.8,
+          "roi_%": 6.8,
+          "clv_%": 1.7
+        },
+        "B1": {
+          "apuestas": 322,
+          "aciertos_%": 25.5,
+          "cuota_media": 3.85,
+          "beneficio_u": -30.0,
+          "roi_%": -9.3,
+          "clv_%": -0.4
+        },
+        "BRA": {
+          "apuestas": 901,
+          "aciertos_%": 26.0,
+          "cuota_media": 3.95,
+          "beneficio_u": -38.8,
+          "roi_%": -4.3,
+          "clv_%": 0.9
+        },
+        "D1": {
+          "apuestas": 580,
+          "aciertos_%": 27.6,
+          "cuota_media": 3.99,
+          "beneficio_u": 7.2,
+          "roi_%": 1.2,
+          "clv_%": 0.4
+        },
+        "D2": {
+          "apuestas": 428,
+          "aciertos_%": 32.0,
+          "cuota_media": 3.53,
+          "beneficio_u": 7.6,
+          "roi_%": 1.8,
+          "clv_%": -0.9
+        },
+        "DNK": {
+          "apuestas": 322,
+          "aciertos_%": 24.2,
+          "cuota_media": 3.86,
+          "beneficio_u": -54.5,
+          "roi_%": -16.9,
+          "clv_%": 1.6
+        },
+        "E0": {
+          "apuestas": 703,
+          "aciertos_%": 26.9,
+          "cuota_media": 4.09,
+          "beneficio_u": 10.4,
+          "roi_%": 1.5,
+          "clv_%": 0.5
+        },
+        "E1": {
+          "apuestas": 863,
+          "aciertos_%": 30.7,
+          "cuota_media": 3.72,
+          "beneficio_u": 32.5,
+          "roi_%": 3.8,
+          "clv_%": -1.8
+        },
+        "E2": {
+          "apuestas": 836,
+          "aciertos_%": 31.7,
+          "cuota_media": 3.63,
+          "beneficio_u": 22.2,
+          "roi_%": 2.7,
+          "clv_%": -1.9
+        },
+        "F1": {
+          "apuestas": 535,
+          "aciertos_%": 26.7,
+          "cuota_media": 3.88,
+          "beneficio_u": -47.8,
+          "roi_%": -8.9,
+          "clv_%": 0.6
+        },
+        "F2": {
+          "apuestas": 543,
+          "aciertos_%": 32.0,
+          "cuota_media": 3.57,
+          "beneficio_u": 12.0,
+          "roi_%": 2.2,
+          "clv_%": -2.5
+        },
+        "G1": {
+          "apuestas": 263,
+          "aciertos_%": 22.4,
+          "cuota_media": 4.35,
+          "beneficio_u": -28.8,
+          "roi_%": -11.0,
+          "clv_%": -0.9
+        },
+        "I1": {
+          "apuestas": 602,
+          "aciertos_%": 27.9,
+          "cuota_media": 3.75,
+          "beneficio_u": -64.3,
+          "roi_%": -10.7,
+          "clv_%": -0.3
+        },
+        "I2": {
+          "apuestas": 578,
+          "aciertos_%": 27.0,
+          "cuota_media": 3.47,
+          "beneficio_u": -79.9,
+          "roi_%": -13.8,
+          "clv_%": -2.4
+        },
+        "JPN": {
+          "apuestas": 667,
+          "aciertos_%": 32.4,
+          "cuota_media": 3.3,
+          "beneficio_u": -11.1,
+          "roi_%": -1.7,
+          "clv_%": 0.7
+        },
+        "MEX": {
+          "apuestas": 611,
+          "aciertos_%": 30.1,
+          "cuota_media": 3.78,
+          "beneficio_u": 7.0,
+          "roi_%": 1.1,
+          "clv_%": 1.2
+        },
+        "N1": {
+          "apuestas": 396,
+          "aciertos_%": 28.8,
+          "cuota_media": 4.25,
+          "beneficio_u": 48.6,
+          "roi_%": 12.3,
+          "clv_%": -1.0
+        },
+        "NOR": {
+          "apuestas": 475,
+          "aciertos_%": 24.0,
+          "cuota_media": 4.17,
+          "beneficio_u": -54.5,
+          "roi_%": -11.5,
+          "clv_%": 0.9
+        },
+        "P1": {
+          "apuestas": 272,
+          "aciertos_%": 26.5,
+          "cuota_media": 3.86,
+          "beneficio_u": -43.6,
+          "roi_%": -16.0,
+          "clv_%": -2.4
+        },
+        "POL": {
+          "apuestas": 512,
+          "aciertos_%": 29.3,
+          "cuota_media": 3.63,
+          "beneficio_u": -25.0,
+          "roi_%": -4.9,
+          "clv_%": 0.8
+        },
+        "SC0": {
+          "apuestas": 214,
+          "aciertos_%": 21.0,
+          "cuota_media": 3.94,
+          "beneficio_u": -46.4,
+          "roi_%": -21.7,
+          "clv_%": -2.2
+        },
+        "SP1": {
+          "apuestas": 633,
+          "aciertos_%": 25.9,
+          "cuota_media": 3.87,
+          "beneficio_u": -88.5,
+          "roi_%": -14.0,
+          "clv_%": -1.8
+        },
+        "SP2": {
+          "apuestas": 783,
+          "aciertos_%": 24.9,
+          "cuota_media": 3.78,
+          "beneficio_u": -121.9,
+          "roi_%": -15.6,
+          "clv_%": -2.3
+        },
+        "SWE": {
+          "apuestas": 473,
+          "aciertos_%": 30.2,
+          "cuota_media": 3.88,
+          "beneficio_u": 14.8,
+          "roi_%": 3.1,
+          "clv_%": 1.0
+        },
+        "SWZ": {
+          "apuestas": 375,
+          "aciertos_%": 31.5,
+          "cuota_media": 3.71,
+          "beneficio_u": 34.3,
+          "roi_%": 9.2,
+          "clv_%": 1.4
+        },
+        "T1": {
+          "apuestas": 551,
+          "aciertos_%": 25.6,
+          "cuota_media": 3.71,
+          "beneficio_u": -93.5,
+          "roi_%": -17.0,
+          "clv_%": -1.8
+        },
+        "USA": {
+          "apuestas": 1259,
+          "aciertos_%": 27.4,
+          "cuota_media": 4.0,
+          "beneficio_u": 23.4,
+          "roi_%": 1.9,
+          "clv_%": 1.2
+        }
+      }
+    }
+  },
+  "referencia_favoritos_cuota_hasta_1_40": {
+    "apuestas": 2397,
+    "aciertos_%": 80.3,
+    "cuota_media": 1.28,
+    "beneficio_u": 65.9,
+    "roi_%": 2.8,
+    "clv_%": -2.0
+  }
+}
