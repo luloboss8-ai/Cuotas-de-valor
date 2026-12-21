@@ -1,6 +1,6 @@
 # Resultados del modelo
 
-_Actualizado automáticamente: 2026-12-20 17:48 UTC_
+_Actualizado automáticamente: 2026-12-21 08:57 UTC_
 
 ## Cómo leer esto
 
@@ -37,13 +37,13 @@ Usa la cuota de Pinnacle (sin margen) como probabilidad justa y busca casas que 
 
 | grupo | apuestas | aciertos_% | cuota_media | beneficio_u | roi_% | clv_% |
 |---|---|---|---|---|---|---|
-| Total | 5,126 | 31.8 | 3.59 | 139.4 | 2.7 | 4.4 |
-| Solo ligas con cuota previa (más realista) | 1,807 | 28.4 | 3.8 | -8.2 | -0.5 | 0.5 |
+| Total | 5,125 | 31.7 | 3.59 | 135.9 | 2.7 | 4.4 |
+| Solo ligas con cuota previa (más realista) | 1,806 | 28.3 | 3.8 | -11.7 | -0.6 | 0.5 |
 | Temporada 2022-23 | 1,396 | 31.6 | 3.56 | 6.4 | 0.5 | 6.0 |
 | Temporada 2023-24 | 1,307 | 31.9 | 3.62 | 47.4 | 3.6 | 6.0 |
 | Temporada 2024-25 | 1,497 | 31.7 | 3.55 | 57.8 | 3.9 | 2.6 |
 | Temporada 2025-26 | 692 | 31.1 | 3.68 | 14.2 | 2.1 | 2.4 |
-| Temporada 2026-27 | 234 | 34.2 | 3.53 | 13.5 | 5.8 | 3.1 |
+| Temporada 2026-27 | 233 | 33.9 | 3.53 | 10.0 | 4.3 | 3.0 |
 
 <details><summary>Por liga</summary>
 
@@ -61,7 +61,7 @@ Usa la cuota de Pinnacle (sin margen) como probabilidad justa y busca casas que 
 | E2 | 93 | 24.7 | 4.06 | -8.9 | -9.6 | 2.1 |
 | F1 | 68 | 23.5 | 3.92 | -12.0 | -17.7 | 6.1 |
 | F2 | 124 | 24.2 | 3.69 | -23.3 | -18.8 | -2.4 |
-| G1 | 185 | 27.0 | 3.94 | -0.2 | -0.1 | -1.0 |
+| G1 | 184 | 26.6 | 3.93 | -3.7 | -2.0 | -1.1 |
 | I1 | 93 | 33.3 | 4.04 | 24.0 | 25.8 | 5.5 |
 | I2 | 201 | 31.3 | 3.6 | 10.2 | 5.0 | 2.5 |
 | JPN | 311 | 30.5 | 3.4 | -22.0 | -7.1 | 6.9 |
@@ -85,13 +85,13 @@ Mezcla nuestro modelo Elo con la probabilidad del mercado.
 
 | grupo | apuestas | aciertos_% | cuota_media | beneficio_u | roi_% | clv_% |
 |---|---|---|---|---|---|---|
-| Total | 17,319 | 27.9 | 3.79 | -813.6 | -4.7 | -1.4 |
-| Solo ligas con cuota previa (más realista) | 8,741 | 27.3 | 3.79 | -615.1 | -7.0 | -2.9 |
+| Total | 17,318 | 27.9 | 3.79 | -817.1 | -4.7 | -1.4 |
+| Solo ligas con cuota previa (más realista) | 8,740 | 27.3 | 3.79 | -618.6 | -7.1 | -2.9 |
 | Temporada 2022-23 | 4,531 | 27.4 | 3.88 | -207.1 | -4.6 | -0.6 |
 | Temporada 2023-24 | 4,251 | 27.9 | 3.79 | -181.2 | -4.3 | -0.9 |
 | Temporada 2024-25 | 4,249 | 28.2 | 3.69 | -292.2 | -6.9 | -1.4 |
 | Temporada 2025-26 | 3,012 | 28.4 | 3.73 | -136.0 | -4.5 | -2.3 |
-| Temporada 2026-27 | 1,276 | 27.4 | 3.98 | 2.9 | 0.2 | -3.4 |
+| Temporada 2026-27 | 1,275 | 27.4 | 3.98 | -0.6 | -0.0 | -3.4 |
 
 <details><summary>Por liga</summary>
 
@@ -109,7 +109,7 @@ Mezcla nuestro modelo Elo con la probabilidad del mercado.
 | E2 | 887 | 30.9 | 3.61 | 4.6 | 0.5 | -3.4 |
 | F1 | 429 | 24.9 | 3.89 | -63.1 | -14.7 | -1.4 |
 | F2 | 591 | 28.9 | 3.59 | -33.6 | -5.7 | -4.1 |
-| G1 | 311 | 23.5 | 4.21 | -37.5 | -12.1 | -2.7 |
+| G1 | 310 | 23.2 | 4.21 | -41.0 | -13.2 | -2.7 |
 | I1 | 499 | 27.9 | 3.77 | -51.8 | -10.4 | -1.6 |
 | I2 | 687 | 27.7 | 3.51 | -63.6 | -9.3 | -2.9 |
 | JPN | 722 | 31.9 | 3.31 | -28.1 | -3.9 | 0.2 |

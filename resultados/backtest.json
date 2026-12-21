@@ -9,19 +9,19 @@
     "mercado": {
       "descripcion": "Usa la cuota de Pinnacle (sin margen) como probabilidad justa y busca casas que paguen más.",
       "total": {
-        "apuestas": 5126,
-        "aciertos_%": 31.8,
+        "apuestas": 5125,
+        "aciertos_%": 31.7,
         "cuota_media": 3.59,
-        "beneficio_u": 139.4,
+        "beneficio_u": 135.9,
         "roi_%": 2.7,
         "clv_%": 4.4
       },
       "solo_ligas_con_cuota_previa": {
-        "apuestas": 1807,
-        "aciertos_%": 28.4,
+        "apuestas": 1806,
+        "aciertos_%": 28.3,
         "cuota_media": 3.8,
-        "beneficio_u": -8.2,
-        "roi_%": -0.5,
+        "beneficio_u": -11.7,
+        "roi_%": -0.6,
         "clv_%": 0.5
       },
       "por_temporada": {
@@ -58,12 +58,12 @@
           "clv_%": 2.4
         },
         "2026-27": {
-          "apuestas": 234,
-          "aciertos_%": 34.2,
+          "apuestas": 233,
+          "aciertos_%": 33.9,
           "cuota_media": 3.53,
-          "beneficio_u": 13.5,
-          "roi_%": 5.8,
-          "clv_%": 3.1
+          "beneficio_u": 10.0,
+          "roi_%": 4.3,
+          "clv_%": 3.0
         }
       },
       "por_liga": {
@@ -164,12 +164,12 @@
           "clv_%": -2.4
         },
         "G1": {
-          "apuestas": 185,
-          "aciertos_%": 27.0,
-          "cuota_media": 3.94,
-          "beneficio_u": -0.2,
-          "roi_%": -0.1,
-          "clv_%": -1.0
+          "apuestas": 184,
+          "aciertos_%": 26.6,
+          "cuota_media": 3.93,
+          "beneficio_u": -3.7,
+          "roi_%": -2.0,
+          "clv_%": -1.1
         },
         "I1": {
           "apuestas": 93,
@@ -296,19 +296,19 @@
     "modelo": {
       "descripcion": "Mezcla nuestro modelo Elo con la probabilidad del mercado.",
       "total": {
-        "apuestas": 17319,
+        "apuestas": 17318,
         "aciertos_%": 27.9,
         "cuota_media": 3.79,
-        "beneficio_u": -813.6,
+        "beneficio_u": -817.1,
         "roi_%": -4.7,
         "clv_%": -1.4
       },
       "solo_ligas_con_cuota_previa": {
-        "apuestas": 8741,
+        "apuestas": 8740,
         "aciertos_%": 27.3,
         "cuota_media": 3.79,
-        "beneficio_u": -615.1,
-        "roi_%": -7.0,
+        "beneficio_u": -618.6,
+        "roi_%": -7.1,
         "clv_%": -2.9
       },
       "por_temporada": {
@@ -345,11 +345,11 @@
           "clv_%": -2.3
         },
         "2026-27": {
-          "apuestas": 1276,
+          "apuestas": 1275,
           "aciertos_%": 27.4,
           "cuota_media": 3.98,
-          "beneficio_u": 2.9,
-          "roi_%": 0.2,
+          "beneficio_u": -0.6,
+          "roi_%": -0.0,
           "clv_%": -3.4
         }
       },
@@ -451,11 +451,11 @@
           "clv_%": -4.1
         },
         "G1": {
-          "apuestas": 311,
-          "aciertos_%": 23.5,
+          "apuestas": 310,
+          "aciertos_%": 23.2,
           "cuota_media": 4.21,
-          "beneficio_u": -37.5,
-          "roi_%": -12.1,
+          "beneficio_u": -41.0,
+          "roi_%": -13.2,
           "clv_%": -2.7
         },
         "I1": {
