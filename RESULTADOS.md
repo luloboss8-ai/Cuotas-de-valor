@@ -1,6 +1,6 @@
 # Resultados del modelo
 
-_Actualizado automáticamente: 2026-12-21 17:38 UTC_
+_Actualizado automáticamente: 2026-12-22 10:44 UTC_
 
 ## Cómo leer esto
 
@@ -14,17 +14,19 @@ Cada pick se guardó en `picks/historial.csv` **antes** del partido. El historia
 
 | grupo | apuestas | aciertos_% | cuota_media | beneficio_u | roi_% | clv_% |
 |---|---|---|---|---|---|---|
-| Total | 0 | — | — | 0.0 | — | — |
+| Total | 2 | 0.0 | 4.55 | -2.0 | -100.0 | -4.4 |
+| SP2 | 1 | 0.0 | 5.5 | -1.0 | -100.0 | -4.2 |
+| SWZ | 1 | 0.0 | 3.6 | -1.0 | -100.0 | -4.6 |
 
-Pendientes de jugarse: **2**
+Pendientes de jugarse: **0**
 
 
 ### Últimos 30 picks
 
 | fecha | liga | local | visitante | apuesta | cuota | estado | marcador | beneficio |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | SWZ | Thun | Sion | Local | 3.6 | pendiente | — | — |
-| 2026-12-20 | SP2 | Andorra | Cadiz | Visitante | 5.5 | pendiente | — | — |
+| 2026-12-20 | SWZ | Thun | Sion | Local | 3.6 | calificado | 0-1 | -1.0 |
+| 2026-12-20 | SP2 | Andorra | Cadiz | Visitante | 5.5 | calificado | 1-0 | -1.0 |
 
 ## 2. Backtest (simulación con datos pasados)
 

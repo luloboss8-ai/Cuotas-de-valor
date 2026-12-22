@@ -1,3 +1,3 @@
 id,publicado_utc,estrategia,liga,nombre_liga,fecha,hora_uk,local,visitante,seleccion,apuesta,cuota,prob,cuota_justa,cuota_minima_apostar,ventaja,estado,marcador,acierto,beneficio,clv
-20261220-SP2-Andorra-Cadiz-A,2026-12-18 23:53,mercado,SP2,España - Segunda,2026-12-20,17:30,Andorra,Cadiz,A,Visitante,5.5,0.1874,5.34,5.5,0.0307,pendiente,,,,
-20261220-SWZ-Thun-Sion-H,2026-12-18 23:53,mercado,SWZ,Switzerland,2026-12-20,15:30,Thun,Sion,H,Local,3.6,0.2904,3.44,3.55,0.0455,pendiente,,,,
+20261220-SP2-Andorra-Cadiz-A,2026-12-18 23:53,mercado,SP2,España - Segunda,2026-12-20,17:30,Andorra,Cadiz,A,Visitante,5.5,0.1874,5.34,5.5,0.0307,calificado,1-0,0.0,-1.0,-0.0423
+20261220-SWZ-Thun-Sion-H,2026-12-18 23:53,mercado,SWZ,Switzerland,2026-12-20,15:30,Thun,Sion,H,Local,3.6,0.2904,3.44,3.55,0.0455,calificado,0-1,0.0,-1.0,-0.0455
