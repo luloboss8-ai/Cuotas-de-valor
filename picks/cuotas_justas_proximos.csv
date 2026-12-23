@@ -1,5 +1,2 @@
 fecha,hora_uk,liga,local,visitante,prob_local_%,cuota_justa_local,apostar_si_cuota_local_>=,modelo_elo_local_%,mercado_local_%,prob_empate_%,cuota_justa_empate,apostar_si_cuota_empate_>=,modelo_elo_empate_%,mercado_empate_%,prob_visitante_%,cuota_justa_visitante,apostar_si_cuota_visitante_>=,modelo_elo_visitante_%,mercado_visitante_%
-2026-12-22,18:45,P1,Sp Braga,Academico Viseu,66.5,1.5,1.55,63.0,66.5,20.4,4.91,5.06,22.3,20.4,13.1,7.62,7.85,14.7,13.1
-2026-12-22,19:45,E2,Mansfield,Leyton Orient,45.8,2.18,2.25,42.8,45.8,26.5,3.77,3.88,28.5,26.5,27.6,3.62,3.73,28.7,27.6
-2026-12-22,20:45,P1,Sp Lisbon,Estoril,83.1,1.2,1.24,84.5,83.1,11.3,8.82,9.09,10.6,11.3,5.5,18.05,18.59,4.9,5.5
 2026-12-23,18:00,G1,Olympiakos,AEK,50.9,1.97,2.02,45.0,50.9,26.7,3.75,3.86,28.1,26.7,22.4,4.46,4.59,26.9,22.4
