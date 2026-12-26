@@ -1,6 +1,6 @@
 # Resultados del modelo
 
-_Actualizado automáticamente: 2026-12-26 10:30 UTC_
+_Actualizado automáticamente: 2026-12-26 17:29 UTC_
 
 ## Cómo leer esto
 
