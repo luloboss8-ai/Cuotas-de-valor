@@ -1,6 +1,6 @@
 # Picks pendientes
 
-_Actualizado: 2026-12-31 10:46 UTC_
+_Actualizado: 2026-12-31 17:41 UTC_
 
 Estrategia: `mercado` · Ventaja mínima: 3%
 
