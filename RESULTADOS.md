@@ -1,6 +1,6 @@
 # Resultados del modelo
 
-_Actualizado automáticamente: 2026-12-31 17:41 UTC_
+_Actualizado automáticamente: 2027-01-01 10:44 UTC_
 
 ## Cómo leer esto
 
@@ -19,13 +19,14 @@ Cada pick se guardó en `picks/historial.csv` **antes** del partido. El historia
 | SP2 | 1 | 0.0 | 5.5 | -1.0 | -100.0 | -4.2 |
 | SWZ | 1 | 0.0 | 3.6 | -1.0 | -100.0 | -4.6 |
 
-Pendientes de jugarse: **0**
+Pendientes de jugarse: **1**
 
 
 ### Últimos 30 picks
 
 | fecha | liga | local | visitante | apuesta | cuota | estado | marcador | beneficio |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-04 | SP2 | Eldense | Ceuta | Visitante | 5.5 | pendiente | — | — |
 | 2026-12-27 | B1 | Gent | Antwerp | Visitante | 4.75 | calificado | 3-0 | -1.0 |
 | 2026-12-20 | SWZ | Thun | Sion | Local | 3.6 | calificado | 0-1 | -1.0 |
 | 2026-12-20 | SP2 | Andorra | Cadiz | Visitante | 5.5 | calificado | 1-0 | -1.0 |
