@@ -1,5 +1,4 @@
 fecha,hora_uk,liga,local,visitante,prob_local_%,cuota_justa_local,apostar_si_cuota_local_>=,modelo_elo_local_%,mercado_local_%,prob_empate_%,cuota_justa_empate,apostar_si_cuota_empate_>=,modelo_elo_empate_%,mercado_empate_%,prob_visitante_%,cuota_justa_visitante,apostar_si_cuota_visitante_>=,modelo_elo_visitante_%,mercado_visitante_%
-2027-01-01,20:00,E0,Leeds,Everton,52.9,1.89,1.95,55.0,52.9,27.2,3.67,3.78,25.5,27.2,19.9,5.03,5.18,19.5,19.9
 2027-01-02,11:30,I1,Cagliari,Genoa,35.1,2.85,2.93,40.2,35.1,32.2,3.11,3.2,28.7,32.2,32.7,3.06,3.15,31.1,32.7
 2027-01-02,12:30,E0,Brighton,Man United,52.9,1.89,1.95,55.5,52.9,23.6,4.25,4.37,25.3,23.6,23.6,4.25,4.37,19.2,23.6
 2027-01-02,12:30,SC0,Dundee,Dundee United,31.2,3.21,3.31,35.1,31.2,26.5,3.78,3.89,28.8,26.5,42.4,2.36,2.43,36.1,42.4
